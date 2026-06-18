@@ -1,0 +1,35 @@
+.editorial-page-shell {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(17, 17, 17, 0.22);
+  background: rgba(247, 242, 232, 0.95);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.18);
+}
+
+.editorial-page-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 24%),
+    radial-gradient(circle at 12% 18%, rgba(0, 0, 0, 0.06), transparent 22%),
+    radial-gradient(circle at 84% 12%, rgba(0, 0, 0, 0.05), transparent 18%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.1) 0,
+      rgba(255, 255, 255, 0.1) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  mix-blend-mode: multiply;
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+.editorial-page-shell::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}

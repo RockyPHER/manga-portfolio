@@ -1,0 +1,11 @@
+:root {
+  --color-stage: #ffffff;
+  --color-paper: #ffffff;
+  --color-paper-deep: #ededed;
+  --color-ink: #111111;
+  --color-line: rgba(17, 17, 17, 0.18);
+  --shadow-panel: 0 20px 44px rgba(0, 0, 0, 0.08);
+  --font-display: "Baskerville Old Face", "Palatino Linotype", "Book Antiqua", serif;
+  --font-body: "Aptos", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-mono: "Cascadia Mono", "IBM Plex Mono", "Courier New", monospace;
+}

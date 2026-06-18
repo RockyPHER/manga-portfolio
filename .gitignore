@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+dist
+.turbo
+.DS_Store
+*.log
+*.tsbuildinfo
+.tmp-*
+tmp_*
+.env
+.env.local
+coverage
